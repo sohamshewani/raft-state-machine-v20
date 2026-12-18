@@ -1,0 +1,12 @@
+#!/bin/bash
+# This script runs all the unit and integration tests for the Raft state machine implementation in Java.
+
+cd $(dirname $0)
+
+# Run unit tests
+mvn test -Dtest="*Test"
+
+# Run integration tests
+# You can specify which integration tests to run here
+# For example: mvn test -Dtest=IntegrationTest1,IntegrationTest2
+mvn test -Dtest=IntegrationTest
